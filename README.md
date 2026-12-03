@@ -132,3 +132,4 @@ mi-pwa-utna/
 - **Compatibilidad:** pruébalo en el celular y en la computadora con la
   misma URL de Vercel.
 "# PWA-yeivy" 
+"# PWA-yeivy" 
