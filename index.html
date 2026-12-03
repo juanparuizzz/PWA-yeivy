@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>NIN30N1 — Club Nocturno</title>
+  <meta name="description" content="NIN30N1 — Club nocturno. Menú de bebidas, cuentas por persona y corte de venta." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="NIN30N1" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Pantalla de carga -->
+  <div id="splash" class="splash">
+    <div class="splash-inner">
+      <div class="splash-logo">N</div>
+      <h1 class="splash-title">NIN30N1</h1>
+      <p class="splash-sub">CLUB NOCTURNO</p>
+    </div>
+  </div>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-mark">N</div>
+        <div>
+          <h1 class="brand-name">NIN30N1</h1>
+          <p class="brand-sub">CLUB NOCTURNO · SOLO BEBIDAS</p>
+        </div>
+      </div>
+      <div class="header-badges">
+        <button id="install-btn" class="btn-install hidden" type="button">⬇ Instalar app</button>
+        <span id="turno-badge" class="badge">Turno #1</span>
+        <span id="online-badge" class="badge badge-online">En línea</span>
+      </div>
+    </div>
+  </header>
+
+  <div id="install-hint" class="install-hint hidden">
+    Para instalarla en tu teléfono: en Android y Chrome toca ⋮ → “Instalar app”; en iPhone toca Compartir → “Añadir a pantalla de inicio”.
+    <button id="install-hint-close" class="mini-btn gold" type="button">Entendido</button>
+  </div>
+
+  <div id="offline-banner" class="offline-banner hidden">
+    Sin conexión — trabajando en modo offline. Todo se guarda en este dispositivo.
+  </div>
+
+  <main class="app-main">
+    <section id="view-menu" class="view"></section>
+    <section id="view-cuentas" class="view hidden"></section>
+    <section id="view-corte" class="view hidden"></section>
+    <section id="view-admin" class="view hidden"></section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <nav class="bottom-nav">
+    <button type="button" class="nav-btn active" data-view="menu" onclick="App.setView('menu')">
+      <span class="nav-ico">🍸</span><span>Menú</span>
+    </button>
+    <button type="button" class="nav-btn" data-view="cuentas" onclick="App.setView('cuentas')">
+      <span class="nav-ico">🧾</span><span>Cuentas</span>
+    </button>
+    <button type="button" class="nav-btn" data-view="corte" onclick="App.setView('corte')">
+      <span class="nav-ico">💰</span><span>Corte</span>
+    </button>
+    <button type="button" class="nav-btn" data-view="admin" onclick="App.setView('admin')">
+      <span class="nav-ico">⚙️</span><span>Admin</span>
+    </button>
+  </nav>
+
+  <!-- Supabase (CDN). Si no hay internet, la librería no carga y la app
+       trabaja en modo demo local con localStorage. -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

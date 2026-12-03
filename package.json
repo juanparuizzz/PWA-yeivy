@@ -1,0 +1,1 @@
+{"description":"NIN30N1 — Club nocturno. PWA estática: menú de bebidas, cuentas por persona y corte de venta.","license":"UNLICENSED","name":"nin30n1-pwa-static","private":true,"scripts":{"dev":"npx --yes serve . -l 3000","start":"npx --yes serve . -l 3000"},"version":"1.0.0"}
